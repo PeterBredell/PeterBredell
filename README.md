@@ -2,6 +2,14 @@
 
 Computer science student at Eduvos in Pretoria, South Africa, working toward a career in cybersecurity.
 
+## Education
+
+**BSc Computer Science, Eduvos** (2025 to present)
+
+- Second-year average of 92% across ten modules
+- Top Achiever Award, Block 2 and Block 3, 2026
+- Selected second-year results: Artificial Intelligence Techniques 98%, Object-Oriented Programming in C# 97%, Network Security 96%, Data Structures and Algorithms 96%, Database Systems 95%
+
 ## Projects
 
 | Project | Description | Built with |
