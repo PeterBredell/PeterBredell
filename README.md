@@ -1,10 +1,10 @@
 # Peter Bredell
 
-Computer science student at Eduvos in Pretoria, South Africa, working toward a career in cybersecurity.
+Computer science student at Eduvos in Pretoria, South Africa, working toward a career in cybersecurity. I am looking for an internship in cybersecurity or software development.
 
 ## Education
 
-**BSc Computer Science, Eduvos** (2025 to present)
+**BSc Computer Science, Eduvos** (2025 to present, finishing at the end of 2027)
 
 - Second-year average of 92% across ten modules
 - Top Achiever Award, Block 2 and Block 3, 2026
