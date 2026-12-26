@@ -14,6 +14,8 @@ Computer science student at Eduvos in Pretoria, South Africa, working toward a c
 
 | Project | Description | Built with |
 | --- | --- | --- |
+| Versed (private repository) | Self-hosted web app for memorising Bible verses, with spaced repetition, offline use and sync | TypeScript, SvelteKit, SQLite, Docker |
+| AI Study Tutor (working title, private repository) | Guides students through school work with hints instead of answers | Rust |
 | [MacAddressChanger](https://github.com/PeterBredell/MacAddressChanger) | Command-line tool that changes a network adapter's MAC address on Windows | Python |
 | [pass-strength-checker](https://github.com/PeterBredell/pass-strength-checker) | Checks a password's strength and suggests a stronger one | Python |
 | [CodingClubFrontPage](https://github.com/PeterBredell/CodingClubFrontPage) | Eduvos Coding Club website, built by a team of three for a hackathon ([live site](https://peterbredell.github.io/CodingClubFrontPage/)) | HTML, CSS, JavaScript |
