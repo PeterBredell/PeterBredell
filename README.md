@@ -14,7 +14,7 @@ Computer science student at Eduvos in Pretoria, South Africa, working toward a c
 
 | Project | Description | Built with |
 | --- | --- | --- |
-| SuperIdealStudentApp (private repository) | A study tutor that runs on your own computer and gives hints instead of answers | Rust, JavaScript |
+| Warmer (private repository) | A study tutor that runs on your own computer and gives hints instead of answers | Rust, JavaScript |
 | Versed (private repository) | Self-hosted web app for memorising Bible verses, with spaced repetition, offline use and sync | TypeScript, SvelteKit, SQLite, Docker |
 | [pass-strength-checker](https://github.com/PeterBredell/pass-strength-checker) | Lists what is weak about a password and looks it up in known data breaches without revealing it | Python |
 | [MacAddressChanger](https://github.com/PeterBredell/MacAddressChanger) | Changes, randomises and restores a network adapter's MAC address on Windows | Python |
