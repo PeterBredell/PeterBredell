@@ -14,12 +14,13 @@ Computer science student at Eduvos in Pretoria, South Africa, working toward a c
 
 | Project | Description | Built with |
 | --- | --- | --- |
+| [SuperIdealStudentApp](https://github.com/PeterBredell/superidealstudentapp) | A study tutor that runs on your own computer and gives hints instead of answers | Rust, JavaScript |
 | Versed (private repository) | Self-hosted web app for memorising Bible verses, with spaced repetition, offline use and sync | TypeScript, SvelteKit, SQLite, Docker |
-| AI Study Tutor (working title, private repository) | Guides students through school work with hints instead of answers | Rust |
-| [MacAddressChanger](https://github.com/PeterBredell/MacAddressChanger) | Command-line tool that changes a network adapter's MAC address on Windows | Python |
-| [pass-strength-checker](https://github.com/PeterBredell/pass-strength-checker) | Checks a password's strength and suggests a stronger one | Python |
-| [CodingClubFrontPage](https://github.com/PeterBredell/CodingClubFrontPage) | Eduvos Coding Club website, built by a team of three for a hackathon ([live site](https://peterbredell.github.io/CodingClubFrontPage/)) | HTML, CSS, JavaScript |
-| [PlanAI](https://github.com/PeterBredell/PlanAI) | Prototype study planner, built as a team project | JavaScript, Supabase |
+| [pass-strength-checker](https://github.com/PeterBredell/pass-strength-checker) | Lists what is weak about a password and looks it up in known data breaches without revealing it | Python |
+| [MacAddressChanger](https://github.com/PeterBredell/MacAddressChanger) | Changes, randomises and restores a network adapter's MAC address on Windows | Python |
+| [CodingClubFrontPage](https://github.com/PeterBredell/CodingClubFrontPage) | Eduvos Coding Club website, built by a team of three; it won the club's hackathon ([live site](https://peterbredell.github.io/CodingClubFrontPage/)) | HTML, CSS, JavaScript |
+| [WeatherWebsite](https://github.com/PeterBredell/WeatherWebsite) | The current weather for any city ([live site](https://peterbredell.github.io/WeatherWebsite/)) | HTML, CSS, JavaScript |
+| [dotfiles](https://github.com/PeterBredell/dotfiles) | My Linux desktop setup | Hyprland, shell |
 
 ## Skills
 
@@ -31,4 +32,4 @@ I practise network analysis and ethical hacking through CTFs, Hack The Box and T
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/peter-bredell/)
+[Portfolio](https://peterbredell.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/peter-bredell/)
